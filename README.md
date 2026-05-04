@@ -79,9 +79,9 @@ Convert ER diagrams into SQL queries.
 
 ## 🌐 Connect
 
-📧 your-email@example.com  
-💼 LinkedIn: your-link  
-🌍 Portfolio: your-link  
+📧 your-chaudharyjayant689@gmail.com  
+💼 Instagram: jayant_chaudhary
+🌍 Portfolio: https://portfolio-v54x.vercel.app/
 
 ---
 
